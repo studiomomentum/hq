@@ -30,19 +30,19 @@
       "sha256": "4b2c639a50e089a4e3b87be440ffb52b5c5c8cfd6473a386f325b25f99db7381"
     },
     {
-      "path": "assets/index-C1cWBbc-.css",
-      "bytes": 147046,
-      "sha256": "2500c3da63e0f8f41bfcfe908d2d730e36a22e940481021d3024b31d1f107e2d"
+      "path": "assets/index-CPzSTqDm.js",
+      "bytes": 581698,
+      "sha256": "3e128714f9c797a1a4f4ecada8a81ded36777558456c3f7be74f7e2260e85940"
     },
     {
-      "path": "assets/index-CuL7oklg.js",
-      "bytes": 580879,
-      "sha256": "de4ed6b206de40fba7ed060067a6e43b4919e3041697a71c6292502010a7a6e3"
+      "path": "assets/index-psUB53X1.css",
+      "bytes": 147200,
+      "sha256": "6cf44c531c9d16ea1655f412725cc677ba73b9480d8e0c331a03728e7ee53785"
     },
     {
       "path": "index.html",
       "bytes": 482,
-      "sha256": "d2ec9e664a1cb2297dd2f5d7991858eee7e7bb7ecc1d141602574833e3d8fd80"
+      "sha256": "21583e350cca3165185ac84aaac115da53b58510f5b427441144f6e2b39aac93"
     }
   ],
   "thirdPartyNoticesSha256": "65f6747d7b98fd7fa3becfb7e213ad1a3392c6e5c1b9c62577c68ac053bd08ba"
